@@ -1,12 +1,29 @@
 ## `[HTTP GET]` Get To Do List 
 Endpoint: `Api/v2/ToDo`
 
+### Request
 No request body required.
+
+### Response
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">ToDoTasks</td>
+    <td class="tg-yw4l">List of [[To Do Tasks|ToDoTask]]</td>
+    <td class="tg-yw4l">A list of all the To Do Tasks</td>
+  </tr>
+</table>
+
+***
 
 ## `[HTTP POST]` Add To Do Task
 Endpoint: `Api/v2/ToDo`
 
-### Request Body
+### Request
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
