@@ -1,6 +1,6 @@
 Welcome to the SaltVault wiki!
 
-For a list of API endpoints, refer to these pages:
+### API endpoints
 * [[Bills|Bills API Endpoints]]
 * Shopping
 * Statistics
