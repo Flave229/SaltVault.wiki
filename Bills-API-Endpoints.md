@@ -54,6 +54,6 @@ Endpoint: `Api/v2/Bills`
     <td class="tg-yw4l">RecurringType</td>
     <td class="tg-yw4l">int</td>
     <td class="tg-yw4l">no</td>
-    <td class="tg-yw4l">An enum integer representing the [Recurring Type](https://github.com/Flave229/SaltVault/wiki/Enumerables) of the bill</td>
+    <td class="tg-yw4l">An enum integer representing the [[Recurring Type|Enumerables]] of the bill</td>
   </tr>
 </table>
