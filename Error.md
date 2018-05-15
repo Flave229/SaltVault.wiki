@@ -1,0 +1,12 @@
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Message</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">A string detailing the error that occured</td>
+  </tr>
+</table>
