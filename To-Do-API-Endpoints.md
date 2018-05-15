@@ -113,3 +113,27 @@ Endpoint: `Api/v2/ToDo`
 
 ### Response
 The typical [[Communication Response|CommunicationResponse]] is given back to the user
+
+***
+
+## `[HTTP DELETE]` Delete To Do Task
+Endpoint: `Api/v2/ToDo`
+
+### Request
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Optional</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">no</td>
+    <td class="tg-yw4l">Id for the To Do Task being deleted</td>
+  </tr>
+</table>
+
+### Response
+The typical [[Communication Response|CommunicationResponse]] is given back to the user
