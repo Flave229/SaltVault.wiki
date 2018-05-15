@@ -10,7 +10,7 @@ Endpoint: `Api/v2/Bills`
   </tr>
   <tr>
     <td class="tg-yw4l">Id</td>
-    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">yes</td>
     <td class="tg-yw4l">Optional Field that returns a single bill for the given Id instead of the entire bill list</td>
   </tr>
@@ -46,13 +46,13 @@ Endpoint: `Api/v2/Bills`
   </tr>
   <tr>
     <td class="tg-yw4l">PeopleIds</td>
-    <td class="tg-yw4l">List<int></td>
+    <td class="tg-yw4l">List of integers</td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">A list of the associated ids for all existing people whom the bill belongs to</td>
   </tr>
   <tr>
     <td class="tg-yw4l">RecurringType</td>
-    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">An enum integer representing the [[Recurring Type|Enumerables]] of the bill</td>
   </tr>
@@ -70,7 +70,7 @@ Endpoint: `Api/v2/Bills`
   </tr>
   <tr>
     <td class="tg-yw4l">Id</td>
-    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">The id of the bill being updated</td>
   </tr>
@@ -94,13 +94,13 @@ Endpoint: `Api/v2/Bills`
   </tr>
   <tr>
     <td class="tg-yw4l">PeopleIds</td>
-    <td class="tg-yw4l">List<int></td>
+    <td class="tg-yw4l">List of integers</td>
     <td class="tg-yw4l">yes</td>
     <td class="tg-yw4l">Updated list of ids for the people linked to the bill. If this is not sent, the previous people are preserved</td>
   </tr>
   <tr>
     <td class="tg-yw4l">RecurringType</td>
-    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">yes</td>
     <td class="tg-yw4l">Updated [[Recurring Type|Enumerables]] for the bill. If this is not sent, the previous type is preserved</td>
   </tr>
@@ -118,7 +118,7 @@ Endpoint: `Api/v2/Bills`
   </tr>
   <tr>
     <td class="tg-yw4l">Id</td>
-    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">Id for the bill being deleted</td>
   </tr>
