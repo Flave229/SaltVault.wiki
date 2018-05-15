@@ -147,7 +147,7 @@ The typical [[Communication Response|CommunicationResponse]] is given back to th
 ***
 
 ## `[HTTP DELETE]` Delete Bill
-Endpoint: `Api/v2/ToDo`
+Endpoint: `Api/v2/Bill`
 
 ### Request
 <table class="tg">
