@@ -142,7 +142,7 @@ Endpoint: `Api/v2/Bills`
 </table>
 
 ### Response
-The typical [[Communication Response||CommunicationResponse]] is given back to the user
+The typical [[Communication Response|CommunicationResponse]] is given back to the user
 
 ***
 
@@ -166,4 +166,4 @@ Endpoint: `Api/v2/Bills`
 </table>
 
 ### Response
-The typical [[Communication Response||CommunicationResponse]] is given back to the user
+The typical [[Communication Response|CommunicationResponse]] is given back to the user
