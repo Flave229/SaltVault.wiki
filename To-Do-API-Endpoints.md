@@ -45,7 +45,7 @@ Endpoint: `Api/v2/ToDo`
   </tr>
   <tr>
     <td class="tg-yw4l">PeopleIds</td>
-    <td class="tg-yw4l">List<int></td>
+    <td class="tg-yw4l">List of integers</td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">A list of the associated ids for all existing people whom the To Do Task belongs to</td>
   </tr>
