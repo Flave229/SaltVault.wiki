@@ -6,6 +6,7 @@ No request body required.
 ## `[HTTP POST]` Add To Do Task
 Endpoint: `Api/v2/ToDo`
 
+### Request Body
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -30,5 +31,20 @@ Endpoint: `Api/v2/ToDo`
     <td class="tg-yw4l">List<int></td>
     <td class="tg-yw4l">no</td>
     <td class="tg-yw4l">A list of the associated ids for all existing people whom the To Do Task belongs to</td>
+  </tr>
+</table>
+
+### Response
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Id</td>
+    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">The id of the newly created To Do Task</td>
   </tr>
 </table>
