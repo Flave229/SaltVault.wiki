@@ -1,6 +1,7 @@
 ## `[HTTP GET]` Get Bill List 
 Endpoint: `Api/v2/Bills`
 
+### Request
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -16,9 +17,26 @@ Endpoint: `Api/v2/Bills`
   </tr>
 </table>
 
+### Response
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Bills</td>
+    <td class="tg-yw4l">List of [[Bills|Bill]]</td>
+    <td class="tg-yw4l">Returns a list of all the bills</td>
+  </tr>
+</table>
+
+***
+
 ## `[HTTP POST]` Add Bill
 Endpoint: `Api/v2/Bills`
 
+### Request
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -58,9 +76,26 @@ Endpoint: `Api/v2/Bills`
   </tr>
 </table>
 
+### Response
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Field</b></th>
+    <th class="tg-yw4l"><b>DataType</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Id</td>
+    <td class="tg-yw4l">int</td>
+    <td class="tg-yw4l">The id of the newly created Bill</td>
+  </tr>
+</table>
+
+***
+
 ## `[HTTP PATCH]` Update Bill
 Endpoint: `Api/v2/Bills`
 
+### Request
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -106,9 +141,15 @@ Endpoint: `Api/v2/Bills`
   </tr>
 </table>
 
+### Response
+The typical [[Communication Response||CommunicationResponse]] is given back to the user
+
+***
+
 ## `[HTTP DELETE]` Delete Bill 
 Endpoint: `Api/v2/Bills`
 
+### Request
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -123,3 +164,6 @@ Endpoint: `Api/v2/Bills`
     <td class="tg-yw4l">Id for the bill being deleted</td>
   </tr>
 </table>
+
+### Response
+The typical [[Communication Response||CommunicationResponse]] is given back to the user
