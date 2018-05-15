@@ -1,4 +1,4 @@
-* Home
+* [[Home|Home]]
 * Endpoints
-  * Bills
-  * To Do
+  * [[Bills|Bills API Endpoints]]
+  * [[To Do|To Do API Endpoints]]
