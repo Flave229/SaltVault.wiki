@@ -146,8 +146,8 @@ The typical [[Communication Response|CommunicationResponse]] is given back to th
 
 ***
 
-## `[HTTP DELETE]` Delete Bill 
-Endpoint: `Api/v2/Bills`
+## `[HTTP DELETE]` Delete To Do Task
+Endpoint: `Api/v2/ToDo`
 
 ### Request
 <table class="tg">
@@ -161,7 +161,7 @@ Endpoint: `Api/v2/Bills`
     <td class="tg-yw4l">Id</td>
     <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">no</td>
-    <td class="tg-yw4l">Id for the bill being deleted</td>
+    <td class="tg-yw4l">Id for the To Do Task being deleted</td>
   </tr>
 </table>
 
