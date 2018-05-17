@@ -1,7 +1,7 @@
 ## `[HTTP GET]` Get Bill List 
 Endpoint: `Api/v2/Bills`
 
-### Request (Sent as URL parameters
+### Request (Sent as URL parameters)
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
