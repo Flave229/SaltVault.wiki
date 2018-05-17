@@ -1,7 +1,7 @@
 ## `[HTTP GET]` Get Bill List 
 Endpoint: `Api/v2/Bills`
 
-### Request
+### Request (Sent as URL parameters
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Field</b></th>
@@ -10,7 +10,7 @@ Endpoint: `Api/v2/Bills`
     <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Id</td>
+    <td class="tg-yw4l">id</td>
     <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">yes</td>
     <td class="tg-yw4l">Optional Field that returns a single bill for the given Id instead of the entire bill list</td>
