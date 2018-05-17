@@ -9,4 +9,9 @@
     <td class="tg-yw4l">string</td>
     <td class="tg-yw4l">A string detailing the error that occured</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">OriginalRequest</td>
+    <td class="tg-yw4l">object</td>
+    <td class="tg-yw4l">The original request that was sent</td>
+  </tr>
 </table>
