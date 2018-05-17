@@ -6,6 +6,7 @@
 * Objects
   * [[Bill|Bill]]
   * [[Person|Person]]
+  * [[Item|Item]]
   * [[ToDoTask|ToDoTask]]
   * [[CommunicationResponse|CommunicationResponse]]
   * [[Error|Error]]
