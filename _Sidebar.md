@@ -3,6 +3,7 @@
   * [[Bills|Bills API Endpoints]]
   * [[Shopping|Shopping API Endpoints]]
   * [[To Do|To Do API Endpoints]]
+  * [[Users|User Endpoints]]
 * Objects
   * [[Bill|Bill]]
   * [[Person|Person]]
