@@ -1,4 +1,4 @@
-## `[HTTP GET]` Get To Do List 
+## `[HTTP POST]` User Log In
 Endpoint: `Api/v2/LogIn`
 
 ### Request
