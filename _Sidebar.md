@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * Endpoints
+  * [[Household|Household API Endpoints]]
   * [[Bills|Bills API Endpoints]]
   * [[Shopping|Shopping API Endpoints]]
   * [[To Do|To Do API Endpoints]]
