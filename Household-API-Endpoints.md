@@ -1,4 +1,4 @@
-## `[HTTP DELETE]` Delete Bill
+## `[HTTP DELETE]` Delete Household Data
 Endpoint: `Api/v2/Household`
 
 ### Request
