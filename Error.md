@@ -14,4 +14,9 @@
     <td class="tg-yw4l">object</td>
     <td class="tg-yw4l">The original request that was sent</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">ErrorCode</td>
+    <td class="tg-yw4l">[[ErrorCode|ErrorCode]]</td>
+    <td class="tg-yw4l">The code associated with the error</td>
+  </tr>
 </table>
