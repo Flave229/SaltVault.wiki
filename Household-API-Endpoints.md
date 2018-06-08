@@ -12,9 +12,9 @@ No request body required.
     <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Id</td>
-    <td class="tg-yw4l">integer</td>
-    <td class="tg-yw4l">The id of the house that the logged in user belongs to</td>
+    <td class="tg-yw4l">House</td>
+    <td class="tg-yw4l">[[House|House]]</td>
+    <td class="tg-yw4l">A House object containing all the relevent Household information</td>
   </tr>
 </table>
 
