@@ -6,6 +6,7 @@
   * [[To Do|To Do API Endpoints]]
   * [[Users|User Endpoints]]
 * Objects
+  * [[House|House]]
   * [[Bill|Bill]]
   * [[Person|Person]]
   * [[Item|Item]]
