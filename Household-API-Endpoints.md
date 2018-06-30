@@ -81,18 +81,7 @@ Endpoint: `Api/v2/Household`
 </table>
 
 ### Response
-<table class="tg">
-  <tr>
-    <th class="tg-yw4l"><b>Field</b></th>
-    <th class="tg-yw4l"><b>DataType</b></th>
-    <th class="tg-yw4l"><b>Description</b></th>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Id</td>
-    <td class="tg-yw4l">int</td>
-    <td class="tg-yw4l">The id of the newly created House</td>
-  </tr>
-</table>
+The typical [[Communication Response|CommunicationResponse]] is given back to the user
 
 ***
 
